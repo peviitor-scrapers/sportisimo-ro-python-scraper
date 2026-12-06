@@ -10,18 +10,11 @@
 | Location | MUNICIPIUL BUCUREŞTI, SECTOR 2, STR DELEA VECHE, NR.24, MODUL M5+M3.1, BL.CORP A, ET.1 |
 | Website | [https://www.sportisimo.ro](https://www.sportisimo.ro) |
 | Careers | [https://www.ejobs.ro/locuri-de-munca/sportisimo](https://www.ejobs.ro/locuri-de-munca/sportisimo) |
-| Last Scraped | 2026-12-05 |
+| Last Scraped | 2026-12-06 |
 
-## Current Job Listings (7)
+## Current Job Listings (6)
 
-_Generated: 2026-12-05T14:51:44.420893+00:00_
-
-### Lucrator Comercial Arad
-
-- **URL:** [https://www.ejobs.ro/user/locuri-de-munca/lucrator-comercial-arad/99286457](https://www.ejobs.ro/user/locuri-de-munca/lucrator-comercial-arad/99286457)
-- **Work Mode:** on-site
-- **Location:** București
-- **Status:** scraped
+_Generated: 2026-12-06T14:50:08.178296+00:00_
 
 ### Lucrator Comercial Satu Mare / Floresti
 
@@ -30,11 +23,11 @@ _Generated: 2026-12-05T14:51:44.420893+00:00_
 - **Location:** București
 - **Status:** scraped
 
-### Lucrator Comercial Pitesti / Ploiesti / Tulcea
+### Lucrator Comercial Arad
 
-- **URL:** [https://www.ejobs.ro/user/locuri-de-munca/lucrator-comercial-pitesti-ploiesti-tulcea/99254402](https://www.ejobs.ro/user/locuri-de-munca/lucrator-comercial-pitesti-ploiesti-tulcea/99254402)
+- **URL:** [https://www.ejobs.ro/user/locuri-de-munca/lucrator-comercial-arad/99286457](https://www.ejobs.ro/user/locuri-de-munca/lucrator-comercial-arad/99286457)
 - **Work Mode:** on-site
-- **Location:** Ploiesti
+- **Location:** București
 - **Status:** scraped
 
 ### Locuri de muncă remote

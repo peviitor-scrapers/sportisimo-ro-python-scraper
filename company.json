@@ -1,5 +1,5 @@
 {
-  "validatedAt": "2026-12-05T14:51:36.266343+00:00",
+  "validatedAt": "2026-12-06T14:50:02.102582+00:00",
   "source": "ANAF",
   "brand": "SPORTISIMO",
   "anaf": {
@@ -56,7 +56,25 @@
     "onrcStatus": 0,
     "onrcStatusLabel": "Funcțiune"
   },
-  "peviitor": null,
+  "peviitor": {
+    "id": "34185884",
+    "company": "SPORTISIMO RO SRL",
+    "brand": "SPORTISIMO",
+    "status": "activ",
+    "location": [
+      "MUNICIPIUL BUCUREŞTI, SECTOR 2, STR DELEA VECHE, NR.24, MODUL M5+M3.1, BL.CORP A, ET.1"
+    ],
+    "website": [
+      "https://www.sportisimo.ro"
+    ],
+    "career": [
+      "https://www.ejobs.ro/locuri-de-munca/sportisimo"
+    ],
+    "lastScraped": "2026-12-05",
+    "scraperFile": "https://github.com/amaliatanase/sportisimo-ro-python-scraper/actions/workflows/scrape.yml",
+    "_version_": 1883748221053829120,
+    "_root_": "34185884"
+  },
   "summary": {
     "company": "SPORTISIMO RO SRL",
     "cif": "34185884",

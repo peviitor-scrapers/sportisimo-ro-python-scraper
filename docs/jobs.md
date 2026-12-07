@@ -10,22 +10,22 @@
 | Location | MUNICIPIUL BUCUREŞTI, SECTOR 2, STR DELEA VECHE, NR.24, MODUL M5+M3.1, BL.CORP A, ET.1 |
 | Website | [https://www.sportisimo.ro](https://www.sportisimo.ro) |
 | Careers | [https://www.ejobs.ro/locuri-de-munca/sportisimo](https://www.ejobs.ro/locuri-de-munca/sportisimo) |
-| Last Scraped | 2026-12-06 |
+| Last Scraped | 2026-12-07 |
 
 ## Current Job Listings (6)
 
-_Generated: 2026-12-06T14:50:08.178296+00:00_
-
-### Lucrator Comercial Satu Mare / Floresti
-
-- **URL:** [https://www.ejobs.ro/user/locuri-de-munca/lucrator-comercial-satu-mare-floresti/99260669](https://www.ejobs.ro/user/locuri-de-munca/lucrator-comercial-satu-mare-floresti/99260669)
-- **Work Mode:** on-site
-- **Location:** București
-- **Status:** scraped
+_Generated: 2026-12-07T17:48:23.397915+00:00_
 
 ### Lucrator Comercial Arad
 
 - **URL:** [https://www.ejobs.ro/user/locuri-de-munca/lucrator-comercial-arad/99286457](https://www.ejobs.ro/user/locuri-de-munca/lucrator-comercial-arad/99286457)
+- **Work Mode:** on-site
+- **Location:** București
+- **Status:** scraped
+
+### Lucrator Comercial Satu Mare / Floresti
+
+- **URL:** [https://www.ejobs.ro/user/locuri-de-munca/lucrator-comercial-satu-mare-floresti/99260669](https://www.ejobs.ro/user/locuri-de-munca/lucrator-comercial-satu-mare-floresti/99260669)
 - **Work Mode:** on-site
 - **Location:** București
 - **Status:** scraped

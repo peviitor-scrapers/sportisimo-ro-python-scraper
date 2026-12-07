@@ -1,5 +1,5 @@
 {
-  "validatedAt": "2026-12-06T14:50:02.102582+00:00",
+  "validatedAt": "2026-12-07T17:48:15.452683+00:00",
   "source": "ANAF",
   "brand": "SPORTISIMO",
   "anaf": {
@@ -62,7 +62,9 @@
     "brand": "SPORTISIMO",
     "status": "activ",
     "location": [
-      "MUNICIPIUL BUCUREŞTI, SECTOR 2, STR DELEA VECHE, NR.24, MODUL M5+M3.1, BL.CORP A, ET.1"
+      "judet: Bucureşti",
+      "localitate: Bucureşti Sectorul 2",
+      "adresa: România, Bucureşti, Bucureşti Sectorul 2, DELEA VECHE, 24, CORP A, 1, 2, 24102, MODUL M5+M3.1"
     ],
     "website": [
       "https://www.sportisimo.ro"
@@ -70,9 +72,12 @@
     "career": [
       "https://www.ejobs.ro/locuri-de-munca/sportisimo"
     ],
-    "lastScraped": "2026-12-05",
+    "lastScraped": "2026-12-06",
     "scraperFile": "https://github.com/amaliatanase/sportisimo-ro-python-scraper/actions/workflows/scrape.yml",
-    "_version_": 1883748221053829120,
+    "brands": [
+      "SPORTISIMO"
+    ],
+    "_version_": 1883903551161237512,
     "_root_": "34185884"
   },
   "summary": {

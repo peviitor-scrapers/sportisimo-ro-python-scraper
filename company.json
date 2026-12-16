@@ -1,5 +1,5 @@
 {
-  "validatedAt": "2026-12-14T23:47:31.770280+00:00",
+  "validatedAt": "2026-12-16T01:42:19.163284+00:00",
   "source": "ANAF",
   "brand": "SPORTISIMO",
   "anaf": {
@@ -70,9 +70,11 @@
     "career": [
       "https://www.ejobs.ro/locuri-de-munca/sportisimo"
     ],
-    "lastScraped": "2026-12-13",
+    "lastScraped": "2026-12-14",
     "scraperFile": "https://github.com/amaliatanase/sportisimo-ro-python-scraper/actions/workflows/scrape.yml",
-    "_version_": 1884494520195743744,
+    "blocked": "no",
+    "noscraper": "no",
+    "_version_": 1884597311091245056,
     "_root_": "34185884"
   },
   "summary": {

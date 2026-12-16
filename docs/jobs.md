@@ -14,7 +14,7 @@
 
 ## Current Job Listings (6)
 
-_Generated: 2026-12-16T01:42:27.876560+00:00_
+_Generated: 2026-12-16T16:27:31.110445+00:00_
 
 ### Lucrator Comercial Arad
 

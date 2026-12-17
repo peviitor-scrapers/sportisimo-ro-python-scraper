@@ -1,5 +1,5 @@
 {
-  "validatedAt": "2026-12-16T16:27:22.627308+00:00",
+  "validatedAt": "2026-12-17T12:01:50.886226+00:00",
   "source": "ANAF",
   "brand": "SPORTISIMO",
   "anaf": {
@@ -74,7 +74,7 @@
     "scraperFile": "https://github.com/amaliatanase/sportisimo-ro-python-scraper/actions/workflows/scrape.yml",
     "blocked": "no",
     "noscraper": "no",
-    "_version_": 1884695130552664064,
+    "_version_": 1884750813169975296,
     "_root_": "34185884"
   },
   "summary": {

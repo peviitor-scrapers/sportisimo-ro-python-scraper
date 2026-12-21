@@ -10,11 +10,11 @@
 | Location | MUNICIPIUL BUCUREŞTI, SECTOR 2, STR DELEA VECHE, NR.24, MODUL M5+M3.1, BL.CORP A, ET.1 |
 | Website | [https://www.sportisimo.ro](https://www.sportisimo.ro) |
 | Careers | [https://www.ejobs.ro/locuri-de-munca/sportisimo](https://www.ejobs.ro/locuri-de-munca/sportisimo) |
-| Last Scraped | 2026-12-20 |
+| Last Scraped | 2026-12-21 |
 
 ## Current Job Listings (5)
 
-_Generated: 2026-12-20T11:20:26.153120+00:00_
+_Generated: 2026-12-21T13:44:54.202879+00:00_
 
 ### Lucrator Comercial Arad
 

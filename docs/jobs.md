@@ -10,22 +10,15 @@
 | Location | MUNICIPIUL BUCUREŞTI, SECTOR 2, STR DELEA VECHE, NR.24, MODUL M5+M3.1, BL.CORP A, ET.1 |
 | Website | [https://www.sportisimo.ro](https://www.sportisimo.ro) |
 | Careers | [https://www.ejobs.ro/locuri-de-munca/sportisimo](https://www.ejobs.ro/locuri-de-munca/sportisimo) |
-| Last Scraped | 2026-12-31 |
+| Last Scraped | 2027-01-02 |
 
-## Current Job Listings (6)
+## Current Job Listings (5)
 
-_Generated: 2026-12-31T13:38:41.003100+00:00_
+_Generated: 2027-01-02T12:45:40.404684+00:00_
 
 ### Lucrator Comercial Hunedoara / Satu Mare
 
 - **URL:** [https://www.ejobs.ro/user/locuri-de-munca/lucrator-comercial-hunedoara-satu-mare/99303191](https://www.ejobs.ro/user/locuri-de-munca/lucrator-comercial-hunedoara-satu-mare/99303191)
-- **Work Mode:** on-site
-- **Location:** București
-- **Status:** scraped
-
-### Lucrator Comercial Arad
-
-- **URL:** [https://www.ejobs.ro/user/locuri-de-munca/lucrator-comercial-arad/99286457](https://www.ejobs.ro/user/locuri-de-munca/lucrator-comercial-arad/99286457)
 - **Work Mode:** on-site
 - **Location:** București
 - **Status:** scraped
